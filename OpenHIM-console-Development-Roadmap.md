@@ -20,14 +20,14 @@ Planned releases
 
 ### OpenHIM Console 0.3
 
-* Add visualiser UI
 * Management of contact groups
+* Add UI to view and configure mediators
 * Type-ahead support
 * Bug fixes
 
 ### OpenHIM Console 0.4
 
-* Add UI to view and configure mediators
+* Add visualiser UI
 * Bug fixes
 
 Prior releases
