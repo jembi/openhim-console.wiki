@@ -25,7 +25,7 @@ Planned releases
 * Type-ahead support
 * Bug fixes
 
-### OpenHIM Console 0.4
+### OpenHIM Console 0.4 - ETA: TBD
 
 * Add visualiser UI
 * Bug fixes
