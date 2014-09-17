@@ -18,7 +18,7 @@ Planned releases
 * Add UI for configuring sockets
 * Bug fixes
 
-### OpenHIM Console 0.3
+### OpenHIM Console 0.3 - ETA: early October 2014
 
 * Management of contact groups
 * Add UI to view and configure mediators
