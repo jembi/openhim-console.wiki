@@ -10,7 +10,7 @@ Current Release
 Planned releases
 ----------------
 
-### OpenHIM Console 0.2
+### OpenHIM Console 0.2 - ETA: any day now!
 
 * Add channel metrics UI
 * Add dashboard metrics UI
