@@ -16,11 +16,11 @@ Planned releases
 * Add dashboard metrics UI
 * Add user contact details UI
 * Add UI for configuring sockets
+* Management of contact groups
 * Bug fixes
 
 ### OpenHIM Console 0.3 - ETA: early October 2014
 
-* Management of contact groups
 * Add UI to view and configure mediators
 * Type-ahead support
 * Bug fixes
