@@ -10,7 +10,7 @@ Current Release
 Planned releases
 ----------------
 
-### OpenHIM Console 0.2 - ETA: any day now!
+### OpenHIM Console 0.2.x - ETA: any day now!
 
 * Add channel metrics UI
 * Add dashboard metrics UI
@@ -19,15 +19,18 @@ Planned releases
 * Management of contact groups
 * Bug fixes
 
-### OpenHIM Console 0.3 - ETA: early October 2014
+### OpenHIM Console 1.0.x - ETA: early October 2014
 
 * Add UI to view and configure mediators
 * Type-ahead support
+* Communicate with the HIM core securely
 * Bug fixes
 
-### OpenHIM Console 0.4 - ETA: TBD
+### OpenHIM Console 1.1.x - ETA: TBD
 
 * Add visualiser UI
+* UI changes for new user registration email
+* UI changes for restricted/not-stored request and response bodies
 * Bug fixes
 
 Prior releases
