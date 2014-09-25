@@ -1,16 +1,7 @@
 Current Release
 ---------------
 
-### OpenHIM Console 0.1 - released: 11 Aug 2014
-
-* A transaction log where transactions can be viewed and re-run
-* Management pages for clients, users and channels
-* Secure logon and interaction with the OpenHIM-core API
-
-Planned releases
-----------------
-
-### OpenHIM Console 0.2.x - ETA: any day now!
+### OpenHIM Console 0.2.x - Released: 25 September 2014
 
 * Add channel metrics UI
 * Add dashboard metrics UI
@@ -18,6 +9,9 @@ Planned releases
 * Add UI for configuring sockets
 * Management of contact groups
 * Bug fixes
+
+Planned releases
+----------------
 
 ### OpenHIM Console 1.0.x - ETA: early October 2014
 
@@ -36,4 +30,8 @@ Planned releases
 Prior releases
 --------------
 
-None
+### OpenHIM Console 0.1 - released: 11 Aug 2014
+
+* A transaction log where transactions can be viewed and re-run
+* Management pages for clients, users and channels
+* Secure logon and interaction with the OpenHIM-core API
