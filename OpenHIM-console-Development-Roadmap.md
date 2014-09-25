@@ -1,7 +1,7 @@
 Current Release
 ---------------
 
-### OpenHIM Console 0.2.x - Released: 25 September 2014
+### OpenHIM Console 0.2.x - Released: 25 Sep 2014
 
 * Add channel metrics UI
 * Add dashboard metrics UI
