@@ -13,7 +13,7 @@ Current Release
 Planned releases
 ----------------
 
-### OpenHIM Console 1.0.x - ETA: early October 2014
+### OpenHIM Console 1.0.x - ETA: late October 2014
 
 * Add UI to view and configure mediators
 * Type-ahead support
