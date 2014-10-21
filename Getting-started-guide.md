@@ -4,6 +4,8 @@ This getting started guide will take you through two very important parts of the
 
 To get a better understanding of what a **Clients** and **Channels** are and what they do, you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
 
+**NB!** - Only an Admin user has the permissions to Add/Edit/Delete a **Client** or **Channel**
+
 Clients
 =======
 Follow the below steps to successfully create a **Client**
@@ -18,8 +20,8 @@ Follow the below steps to successfully create a **Client**
     * **Roles** - The **Client** roles field is a list of authorized user groups that are allowed to access this channel. You can either select a role from the suggested roles that appear when you start typing, or you can add a new role to the list by typing in the role and pressing "**Enter**"
     * **Certificate** - The certificate field is used when the OpenHIM core is running using Mutual TLS Authentication and needs to authenticate requests coming from the **Client**.
     * **Basic Auth Password** - The password field is used when the openHIM core is running in basic auth mode and does not require a certificate, it does however require a password.
-* **NB!** - Either a certificate OR a basic auth password is required depending on the configuration. If basic Auth in enabled then only a password is required, if Mutual TLS Authentication is enabled then a **Client** certificate is required.
-* **NB!** - When a **Client** certificate is added or updated, the OpenHIM console will inform the user that a server restart is required. This is for the new certificate to be applied correctly. The user can either decide to manually restart the server at a later time or to click the red "**Restart Server Now!**" button.
+* **NB!** - Either a Certificate OR a Basic Auth Password is required depending on the configuration. If Basic Auth is enabled in the OpenHIM core configuation then only a password is required, if Mutual TLS Authentication is enabled then a **Client** Certificate is required.
+* **NB!** - When a **Client** Certificate is added or updated, the OpenHIM console will inform the user that a server restart is required. This is for the new certificate to be applied correctly. The user can either decide to manually restart the server at a later time or to click the red "**Restart Server Now!**" button.
 
 Channels
 ========
