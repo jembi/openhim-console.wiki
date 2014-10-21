@@ -8,9 +8,12 @@ Clients
 =======
 Follow the below steps to successfully create a **Client**
 * Navigate to the **Clients** menu option found in the left sidebar.
-* On the **Client** page you will be presented with all the created **Clients**
-* Click on the blue "**+ Client**" button to open a popup modal box where you will supply the **Client** details.
-* Supply all the required fields and click the blue "**Save Changes**" button when completed.
+* On the **Client** page you will be presented with a list of all the created **Clients**
+* Click on the blue "**+ Client**" button to open a popup modal box where you will supply the **Client** details **OR** click on one of the existing **Clients** to open up the popup modal with the **Clients'** saved details.
+* Supply all the required fields and click the blue "**Save changes**" button when completed.
+* Explanation of **Client** fields:
+* * **ClientID** - This is a unique ID giving to a client to be used as a reference when adding **Channels** as well as for authorisation checking.
+* * **Client Name** - This is a description name of the client.
 
 Channels
 ========
