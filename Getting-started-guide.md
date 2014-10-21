@@ -57,12 +57,17 @@ Follow the below steps to successfully create/update a **Channel**
         * **Basic Auth Username** - Supply a username if the route requires basic authentication.
         * **Basic Auth Password** - Supply a password if the route requires basic authentication.
         * **Is this the primary route?** - Set whether or not a route is primary.
-        * **+ Save** - All required fields need to be supplied before the blue **+ Save** button becomes active.
-        * **NB!** - Alteast one route needs to be added to the **Channel** and only 1 route is allowed to be set to primary
+        * **+ Save** - All required fields need to be supplied before the blue "**+ Save**" button becomes active.
+        * **NB!** - Alteast one route needs to be added to the **Channel** and only one route is allowed to be set to primary
     * **Alerts**:
-        * **Allowed roles and clients** - [ Explanation to go here... ]
-        * **User groups allowed to view this channel's transactions** - [ Explanation to go here... ]
-        * **User groups allowed to view this channel's transactions request/response body** - [ Explanation to go here... ]
-        * **User groups allowed to rerun this channel's transactions** - [ Explanation to go here... ]
+        * **Status** - Supply the status of a transaction when the alert should be sent. This can be supplied in a range format (e.g 2xx or 4xx)
+        * **Failure Rate (%)** - Supply the failure rate of when to start sending the alerts (e.g 50 - once failure rate above 50% then alerts will be sent)
+        * **Add Users** - Add individual users to receive alerts 
+            * **User** - Select a user from the dropdown to receive a alert
+            * **Method** - Select the method of how the alert should be delivered [Email | SMS]
+            * **Max Alerts** - Select the frequency of how often to send a alert [no max | 1 per hour | 1 per day]
+        * **Add Groups** - Add an entire group to receive alerts
+            * **Add a new group** - Select a group from the dropdown to be added to alerts
+        * **+ Alert** - All required fields need to be supplied before the blue "**+ Save**" button becomes active.
 
 If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-console/issues/new) with the 'documentation' label and we will strive to add it to this page.
