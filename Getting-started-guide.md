@@ -15,7 +15,7 @@ Follow the below steps to successfully create/update a **Client**
 * Supply all the required fields and click the blue "**Save changes**" button when completed.
 * Explanation of **Client** fields:
     * **Client ID** - This is a unique ID giving to a client to be used as a reference when adding **Channels** as well as for authorisation checking.
-    * **Client Name** - This is a description name of the client.
+    * **Client Name** - This is a description name of the **Client**.
     * **Domain** - A domain that is associated with this **Client**.
     * **Roles** - The **Client** roles field is a list of authorized user groups that are allowed to access this channel. You can either select a role from the suggested roles that appear when you start typing, or you can add a new role to the list by typing in the role and pressing "**Enter**"
     * **Certificate** - The certificate field is used when the OpenHIM core is running using Mutual TLS Authentication and needs to authenticate requests coming from the **Client**.
@@ -34,7 +34,32 @@ Follow the below steps to successfully create/update a **Channel**
     * **Channel Name** - [ Explanation to go here... ]
     * **URL Pattern** - [ Explanation to go here... ]
     * **Channel Type** - [ Explanation to go here... ]
-    * ### Access Control:
+    * **Access Control**:
+        * **Allowed roles and clients** - [ Explanation to go here... ]
+        * **User groups allowed to view this channel's transactions** - [ Explanation to go here... ]
+        * **User groups allowed to view this channel's transactions request/response body** - [ Explanation to go here... ]
+        * **User groups allowed to rerun this channel's transactions** - [ Explanation to go here... ]
+    * **Content Matching**:
+        * **Match Content Types** - [ Explanation to go here... ]
+        * Matching Options - [ Explanation to go here... ]
+            * **No Matching** - [ Explanation to go here... ]
+            * **RegEx Matching** - [ Explanation to go here... ]
+            * **XML Matching** - [ Explanation to go here... ]
+            * **JSON Matching** - [ Explanation to go here... ]
+    * **Routes**:
+        * **Mediator Route** - Select a **Mediator** route if any, to populate the required route fields
+        * **Name** - This is a description name of the route
+        * **Route Type** - Select whether this route is an HTTP or TCP request
+        * **Path** - Supply a path the route should follow. If none supplied then the **Channel** URL Pattern will be used.
+        * **Path Transform** - A RegEx can be supplied if a path needs to be transformed - Multiple endpoints can be reached using the same route.
+        * **Host** - The host where this route should go to.
+        * **Port** - The port where this route should go to.
+        * **Basic Auth Username** - Supply a username if the route requires basic authentication.
+        * **Basic Auth Password** - Supply a password if the route requires basic authentication.
+        * **Is this the primary route?** - Set whether or not a route is primary.
+        * **+ Save** - All required fields need to be supplied before the blue **+ Save** button becomes active.
+        * **NB!** - Alteast one route needs to be added to the **Channel** and only 1 route is allowed to be set to primary
+    * **Alerts**:
         * **Allowed roles and clients** - [ Explanation to go here... ]
         * **User groups allowed to view this channel's transactions** - [ Explanation to go here... ]
         * **User groups allowed to view this channel's transactions request/response body** - [ Explanation to go here... ]
