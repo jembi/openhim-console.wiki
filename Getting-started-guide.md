@@ -4,7 +4,7 @@ This getting started guide will take you through two very important parts of the
 
 To get a better understanding of what a **Clients** and **Channels** are and what they do, you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
 
-**NB!** - Only an Admin user has the permissions to Add/Edit/Delete a **Client** or **Channel**
+**NB!** - Only an Admin user has the permission to Add/Edit/Delete a **Client** or **Channel**
 
 Clients
 =======
