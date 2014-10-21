@@ -44,12 +44,12 @@ Follow the below steps to successfully create/update a **Channel**
         * **User groups allowed to view this channel's transactions request/response body** - Supply the groups allowed to view the request/response body of this **Channel's** transactions
         * **User groups allowed to rerun this channel's transactions** - Supply the groups allowed to rerun this **Channel's** transactions
     * **Content Matching**:
-        * **Match Content Types** - [ Explanation to go here... ]
+        * **Match Content Types** - Supply what content type to match too. (e.g text/json)
         * Matching Options - [ Explanation to go here... ]
-            * **No Matching** - [ Explanation to go here... ]
-            * **RegEx Matching** - [ Explanation to go here... ]
-            * **XML Matching** - [ Explanation to go here... ]
-            * **JSON Matching** - [ Explanation to go here... ]
+            * **No Matching** - No matching applicable
+            * **RegEx Matching** - Supply a RegEx to match
+            * **XML Matching** - Supply a X Path as well as a value to match
+            * **JSON Matching** - Supply a JSON property as well as a value to match
     * **Routes**:
         * **Mediator Route** - Select a mediator route if any, to populate the required route fields
         * **Name** - This is a description name of the route
