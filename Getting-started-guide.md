@@ -1,3 +1,5 @@
+OpenHIM Getting Started
+=======================
 This getting started guide will take you through two very important parts of the openHIM console which will allow you to create **Clients** and **Channels** to get messages routed through the systems.
 
 To get a better understanding of what a **Client** and a **Channel** is and what is does you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts)
