@@ -31,14 +31,18 @@ Follow the below steps to successfully create/update a **Channel**
 * Click on the blue "**+ Channel**" button to open a popup modal box where you will supply the **Channel** details **OR** click on one of the existing **Channels** to open up the popup modal with the **Channels'** saved details.
 * Supply all the required fields and click the blue "**Save changes**" button when completed.
 * Explanation of **Channel** fields:
-    * **Channel Name** - [ Explanation to go here... ]
-    * **URL Pattern** - [ Explanation to go here... ]
-    * **Channel Type** - [ Explanation to go here... ]
+    * **Channel Name** - This is a description name of the **Channel**.
+    * **URL Pattern** - Supply a URL pattern to match an incoming transaction
+    * **Channel Type** - Select a **Channel** type
+        * **HTTP** - Default **Channel** type.
+        * **TCP** - Supply a TCP Host and Port
+        * **TLS** - Supply a TLS Host and Port
+        * **Polling** - Supply a Polling schedule - Cron format: '*/10 * * * *' or Written format: '10 minutes'
     * **Access Control**:
-        * **Allowed roles and clients** - [ Explanation to go here... ]
-        * **User groups allowed to view this channel's transactions** - [ Explanation to go here... ]
-        * **User groups allowed to view this channel's transactions request/response body** - [ Explanation to go here... ]
-        * **User groups allowed to rerun this channel's transactions** - [ Explanation to go here... ]
+        * **Allowed roles and clients** - Supply the roles and **Clients** allowed to make requests to this channel
+        * **User groups allowed to view this channel's transactions** - Supply the groups allowed to view this **Channel's** transactions
+        * **User groups allowed to view this channel's transactions request/response body** - Supply the groups allowed to view the request/response body of this **Channel's** transactions
+        * **User groups allowed to rerun this channel's transactions** - Supply the groups allowed to rerun this **Channel's** transactions
     * **Content Matching**:
         * **Match Content Types** - [ Explanation to go here... ]
         * Matching Options - [ Explanation to go here... ]
@@ -47,7 +51,7 @@ Follow the below steps to successfully create/update a **Channel**
             * **XML Matching** - [ Explanation to go here... ]
             * **JSON Matching** - [ Explanation to go here... ]
     * **Routes**:
-        * **Mediator Route** - Select a **Mediator** route if any, to populate the required route fields
+        * **Mediator Route** - Select a mediator route if any, to populate the required route fields
         * **Name** - This is a description name of the route
         * **Route Type** - Select whether this route is an HTTP or TCP request
         * **Path** - Supply a path the route should follow. If none supplied then the **Channel** URL Pattern will be used.
