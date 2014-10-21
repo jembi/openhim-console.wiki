@@ -18,8 +18,8 @@ Follow the below steps to successfully create a **Client**
     * **Roles** - The **Client** roles field is a list of authorized user groups that are allowed to access this channel. You can either select a role from the suggested roles that appear when you start typing, or you can add a new role to the list by typing in the role and pressing "**Enter**"
     * **Certificate** - The certificate field is used when the OpenHIM core is running using Mutual TLS Authentication and needs to authenticate requests coming from the **Client**.
     * **Basic Auth Password** - The password field is used when the openHIM core is running in basic auth mode and does not require a certificate, it does however require a password.
-    * **NB!** - Either a certificate OR a basic auth password is required depending on the configuration. If basic Auth in enabled then only a password is required, if Mutual TLS Authentication is enabled then a **Client** certificate is required.
-    * **NB!** - When a **Client** certificate is added or updated, the OpenHIM console will inform the user that a server restart is required. This is for the new certificate to be applied correctly. The user can either decide to manually restart the server at a later time or to click the red "**Restart Server Now!**" button.
+* **NB!** - Either a certificate OR a basic auth password is required depending on the configuration. If basic Auth in enabled then only a password is required, if Mutual TLS Authentication is enabled then a **Client** certificate is required.
+* **NB!** - When a **Client** certificate is added or updated, the OpenHIM console will inform the user that a server restart is required. This is for the new certificate to be applied correctly. The user can either decide to manually restart the server at a later time or to click the red "**Restart Server Now!**" button.
 
 Channels
 ========
