@@ -2,15 +2,15 @@ OpenHIM Getting Started
 =======================
 This getting started guide will take you through two very important parts of the openHIM console which will allow you to create **Clients** and **Channels** to get messages routed through the system.
 
-To get a better understanding of what a **Clients** and **Channels** are and what they do, you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
+To get a better understanding of what **Clients** and **Channels** are and what they do, you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
 
 **NB!** - Only an Admin user has the permission to Add/Edit/Delete a **Client** or **Channel**
 
 Clients
 =======
-Follow the below steps to successfully create a **Client**
+Follow the below steps to successfully create/update a **Client**
 * Navigate to the **Clients** menu option found in the left sidebar.
-* On the **Client** page you will be presented with a list of all the created **Clients**
+* On the **Clients** page you will be presented with a list of all the created **Clients**
 * Click on the blue "**+ Client**" button to open a popup modal box where you will supply the **Client** details **OR** click on one of the existing **Clients** to open up the popup modal with the **Clients'** saved details.
 * Supply all the required fields and click the blue "**Save changes**" button when completed.
 * Explanation of **Client** fields:
@@ -25,5 +25,19 @@ Follow the below steps to successfully create a **Client**
 
 Channels
 ========
+Follow the below steps to successfully create/update a **Channel**
+* Navigate to the **Channels** menu option found in the left sidebar.
+* On the **Channels** page you will be presented with a list of all the created **Channels**
+* Click on the blue "**+ Channel**" button to open a popup modal box where you will supply the **Channel** details **OR** click on one of the existing **Channels** to open up the popup modal with the **Channels'** saved details.
+* Supply all the required fields and click the blue "**Save changes**" button when completed.
+* Explanation of **Channel** fields:
+    * **Channel Name** - [ Explanation to go here... ]
+    * **URL Pattern** - [ Explanation to go here... ]
+    * **Channel Type** - [ Explanation to go here... ]
+    * ### Access Control:
+        * **Allowed roles and clients** - [ Explanation to go here... ]
+        * **User groups allowed to view this channel's transactions** - [ Explanation to go here... ]
+        * **User groups allowed to view this channel's transactions request/response body** - [ Explanation to go here... ]
+        * **User groups allowed to rerun this channel's transactions** - [ Explanation to go here... ]
 
 If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-console/issues/new) with the 'documentation' label and we will strive to add it to this page.
