@@ -2,7 +2,7 @@ OpenHIM Getting Started
 =======================
 This getting started guide will take you through two very important parts of the openHIM console which will allow you to create **Clients** and **Channels** to get messages routed through the system.
 
-To get a better understanding of what a **Client** and a **Channel** is and what is does you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
+To get a better understanding of what a **Clients** and **Channels** are and what they do, you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
 
 Clients
 =======
@@ -12,8 +12,14 @@ Follow the below steps to successfully create a **Client**
 * Click on the blue "**+ Client**" button to open a popup modal box where you will supply the **Client** details **OR** click on one of the existing **Clients** to open up the popup modal with the **Clients'** saved details.
 * Supply all the required fields and click the blue "**Save changes**" button when completed.
 * Explanation of **Client** fields:
-    * **ClientID** - This is a unique ID giving to a client to be used as a reference when adding **Channels** as well as for authorisation checking.
+    * **Client ID** - This is a unique ID giving to a client to be used as a reference when adding **Channels** as well as for authorisation checking.
     * **Client Name** - This is a description name of the client.
+    * **Domain** - A domain that is associated with this **Client**.
+    * **Roles** - The **Client** roles field is a list of authorized user groups that are allowed to access this channel. You can either select a role from the suggested roles that appear when you start typing, or you can add a new role to the list by typing in the role and pressing "**Enter**"
+    * **Certificate** - The certificate field is used when the OpenHIM core is running using Mutual TLS Authentication and needs to authenticate requests coming from the **Client**.
+    * **Basic Auth Password** - The password field is used when the openHIM core is running in basic auth mode and does not require a certificate, it does however require a password.
+    * **NB!** - Either a certificate OR a basic auth password is required depending on the configuration. If basic Auth in enabled then only a password is required, if Mutual TLS Authentication is enabled then a **Client** certificate is required.
+    * **NB!** - When a **Client** certificate is added or updated, the OpenHIM console will inform the user that a server restart is required. This is for the new certificate to be applied correctly. The user can either decide to manually restart the server at a later time or to click the red "**Restart Server Now!**" button.
 
 Channels
 ========
