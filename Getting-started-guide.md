@@ -51,7 +51,7 @@ Follow the below steps to successfully create/update a **Channel**
         * **User groups allowed to rerun this channel's transactions** - Supply the groups allowed to rerun this **Channel's** transactions
     * **Content Matching**:
         * **Match Content Types** - Supply what content type to match too. (e.g text/json)
-        * Matching Options - [ Explanation to go here... ]
+        * Matching Options - These options allows a **Channel** to be used if the request body matches certain conditions.
             * **No Matching** - No matching applicable
             * **RegEx Matching** - Supply a RegEx to match
             * **XML Matching** - Supply a X Path as well as a value to match
