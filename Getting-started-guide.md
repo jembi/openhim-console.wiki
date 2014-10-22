@@ -1,8 +1,14 @@
-OpenHIM Getting Started
-=======================
+Getting started with the OpenHIM Console
+========================================
 This getting started guide will take you through two very important parts of the openHIM console which will allow you to create **Clients** and **Channels** to get messages routed through the system.
 
-To get a better understanding of what **Clients** and **Channels** are and what they do, you can read the OpenHIM terminology section found [here](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts#openhim-terminology)
+Before you get started with **Clients** and **Channels** you will need openHIM core and openHIM console setup. To do so, follow the installation guide for [openHIM core](https://github.com/jembi/openhim-core-js#quickstart-guide) and [openHIM console](https://github.com/jembi/openhim-console#developer-guide)
+
+To get a better understanding of what the openHIM core does and how it works, read up on the [openHIM core concepts](https://github.com/jembi/openhim-core-js/wiki/OpenHIM-core-concepts)
+
+Adding a **Client** allows the OpenHIM to authenticate requests coming through the system and a **Channel** allows a request to be routed to one more more endpoints. 
+
+Once the OpenHIM core has been setup correctly, a default admin user is created which will allow you to manage **Clients** and **Channels**. The default admin user login credentails can be found [here](https://github.com/jembi/openhim-console/wiki/Managing-users#user-types). It is suggested to change the default admin user credentails when setup in a production environment.
 
 **NB!** - Only an Admin user has the permission to Add/Edit/Delete a **Client** or **Channel**
 
@@ -15,10 +21,10 @@ Follow the below steps to successfully create/update a **Client**
 * Supply all the required fields and click the blue "**Save changes**" button when completed.
 * Explanation of **Client** fields:
     * **Client ID** - This is a unique ID giving to a client to be used as a reference when adding **Channels** as well as for authorisation checking.
-    * **Client Name** - This is a description name of the **Client**.
-    * **Domain** - A domain that is associated with this **Client**.
+    * **Client Name** - This is a descriptive name of the **Client**.
+    * **Domain** - A domain that is associated with this **Client** - **NB!** The domain needs to match the CN of the certificate if a certificate is used otherwise the **Client** won't be authorised successfully.
     * **Roles** - The **Client** roles field is a list of authorized user groups that are allowed to access this channel. You can either select a role from the suggested roles that appear when you start typing, or you can add a new role to the list by typing in the role and pressing "**Enter**"
-    * **Certificate** - The certificate field is used when the OpenHIM core is running using Mutual TLS Authentication and needs to authenticate requests coming from the **Client**.
+    * **Certificate** - The certificate field is used when the OpenHIM core is running using Mutual TLS Authentication and needs to authenticate requests coming from the **Client**. By default, openHIM core uses Mutual TLS Authentication
     * **Basic Auth Password** - The password field is used when the openHIM core is running in basic auth mode and does not require a certificate, it does however require a password.
 * **NB!** - Either a Certificate OR a Basic Auth Password is required depending on the configuration. If Basic Auth is enabled in the OpenHIM core configuation then only a password is required, if Mutual TLS Authentication is enabled then a **Client** Certificate is required.
 * **NB!** - When a **Client** Certificate is added or updated, the OpenHIM console will inform the user that a server restart is required. This is for the new certificate to be applied correctly. The user can either decide to manually restart the server at a later time or to click the red "**Restart Server Now!**" button.
@@ -31,13 +37,13 @@ Follow the below steps to successfully create/update a **Channel**
 * Click on the blue "**+ Channel**" button to open a popup modal box where you will supply the **Channel** details **OR** click on one of the existing **Channels** to open up the popup modal with the **Channels'** saved details.
 * Supply all the required fields and click the blue "**Save changes**" button when completed.
 * Explanation of **Channel** fields:
-    * **Channel Name** - This is a description name of the **Channel**.
-    * **URL Pattern** - Supply a URL pattern to match an incoming transaction
+    * **Channel Name** - This is a descriptive name of the **Channel**.
+    * **URL Pattern** - Supply a URL pattern to match an incoming transaction - **NB!** this field excepts a RegEx value - More information on RegEx can be found [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) or [here](http://www.regular-expressions.info/)
     * **Channel Type** - Select a **Channel** type
         * **HTTP** - Default **Channel** type.
         * **TCP** - Supply a TCP Host and Port
         * **TLS** - Supply a TLS Host and Port
-        * **Polling** - Supply a Polling schedule - Cron format: '*/10 * * * *' or Written format: '10 minutes'
+        * **Polling** - Supply a Polling schedule - Cron format: '*/10 * * * *' or Written format: '10 minutes' - The module 'Agenda' is used to accomplish the polling - You can find more documentation [here](https://github.com/rschmukler/agenda)
     * **Access Control**:
         * **Allowed roles and clients** - Supply the roles and **Clients** allowed to make requests to this channel
         * **User groups allowed to view this channel's transactions** - Supply the groups allowed to view this **Channel's** transactions
@@ -52,15 +58,15 @@ Follow the below steps to successfully create/update a **Channel**
             * **JSON Matching** - Supply a JSON property as well as a value to match
     * **Routes**:
         * **Mediator Route** - Select a mediator route if any, to populate the required route fields
-        * **Name** - This is a description name of the route
+        * **Name** - This is a descriptive name of the route
         * **Route Type** - Select whether this route is an HTTP or TCP request
         * **Path** - Supply a path the route should follow. If none supplied then the **Channel** URL Pattern will be used.
-        * **Path Transform** - A RegEx can be supplied if a path needs to be transformed - Multiple endpoints can be reached using the same route.
+        * **Path Transform** - Applies a sed-like expression to the path string - Multiple endpoints can be reached using the same route.
         * **Host** - The host where this route should go to.
         * **Port** - The port where this route should go to.
         * **Basic Auth Username** - Supply a username if the route requires basic authentication.
         * **Basic Auth Password** - Supply a password if the route requires basic authentication.
-        * **Is this the primary route?** - Set whether or not a route is primary.
+        * **Is this the primary route?** - Set whether or not a route is primary - Setting a route to primary indicates that this is the first route to check and is the primary endpoint to reach.
         * **+ Save** - All required fields need to be supplied before the blue "**+ Save**" button becomes active.
         * **NB!** - Alteast one route needs to be added to the **Channel** and only one route is allowed to be set to primary
     * **Alerts**:
