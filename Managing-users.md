@@ -72,6 +72,7 @@ Optional Fields are as follows:
 The two kinds of reports mentioned above send transaction metrics aggregated over a period. In these reports, you can see, the number of transactions that went through as well as their statuses.
 
 The statuses are as follows:  
+
 1. Failed
 2. Processing
 3. Completed
