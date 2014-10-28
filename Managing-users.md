@@ -1,15 +1,13 @@
-## ROADMAP
-
 ### Overview
 
 In order to use the OpenHIM you have to be a registered user with the relevant permissions:
 A default super/admin user is provided when you first run the OpenHIM
 
-## User types:
-**Default admin user **
 
-`username: root@openhim.org
-password: openhim-password`
+The default admin user is a as follows:
+
+username: root@openhim.org
+password: openhim-password
 
 NB: It is recommended that you change these as soon as you have installed the him to avoid abuse.
 
