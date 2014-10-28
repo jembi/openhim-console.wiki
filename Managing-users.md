@@ -78,6 +78,14 @@ The statuses are as follows:
 3. Completed
 4. Completed with errors
 5. Successful
+
+## Filter and list settings
+
+1. Filter settings: Here you set how you want to view transactions on the Transactions page by default. You can default it to show transactions by status by channel as well as limit the number of transactions per page.
+
+2. List settings: Upon clicking on a transaction in the transactions page, you can choose by default whether to view the transaction on the same page, or to open it in a new window altogether.
+
+
  
 
 
