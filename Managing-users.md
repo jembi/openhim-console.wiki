@@ -7,6 +7,7 @@ A default super/admin user is provided when you first run the OpenHIM
 The default admin user is a as follows:
 
 username: root@openhim.org
+
 password: openhim-password
 
 NB: It is recommended that you change these as soon as you have installed the him to avoid abuse.
