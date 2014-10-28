@@ -23,10 +23,11 @@ Users accounts are created in order to give users of the system an certain capab
 
 ### Differentiate from API clients:
 
-Clients are a special kind of user that can route transactions through the OpenHIM via the API
-further details  are provided in [this section](https://github.com/jembi/openhim-console/wiki/Getting-started-guide#clients) 
+Clients are different from users, they represent systems that can route transactions through the OpenHIM further details  are provided in [this section](https://github.com/jembi/openhim-console/wiki/Getting-started-guide#clients) 
 
 ### User Groups:
+
+Groups can be created by just adding that group as a text string in the user form. When you go on to create the channel, you just need to make sure the group matches the one you specified when you created the user.
 
 There are 2 kinds of group
 
@@ -36,12 +37,16 @@ set whether the group has any the Roles below.
 
 ### Roles
 
-The roles are pretty self explanatory and are listed below with some brief explanations.
+Users belonging to a certain group can be assigned certain roles on a channel depending on the desired permissions. This is done by adding the group to which they belong to that particular
+role.
+
+The roles themselves are pretty self explanatory and are listed below with some brief explanations.
 
 1. Can view channel transactions
 2. Can view channel transaction bodies - bodies may contain private patient data
 3. Can re-run transactions. - this needs to be done with good reason because it may cause downstream duplicates and data corruption.
 
+Also on the users page, there is a matrix that shows these permissions and can be viewed by clicking the button above the list of users.
 
 ### Walk through and examples
 
@@ -61,6 +66,20 @@ Optional Fields are as follows:
 2. Recieve daily reports, via email
 3. Receive weekly reports, via email
 4. Filter & List settings: here you may pre-define how you want to view your transactions
+
+## Reports
+
+The two kinds of reports mentioned above send transaction metrics aggregated over a period. In these reports, you can see, the number of transactions that went through as well as their statuses.
+
+The statuses are as follows:  
+1. Failed
+2. Processing
+3. Completed
+4. Completed with errors
+5. Successful
+ 
+
+
 
 
 
