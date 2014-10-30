@@ -7,7 +7,6 @@ A default super/admin user is provided when you first run the OpenHIM
 The default admin user is a as follows:
 
 username: root@openhim.org
-
 password: openhim-password
 
 NB: It is recommended that you change these as soon as you have installed the him to avoid abuse.
@@ -62,8 +61,8 @@ Required fields, are as follows:
 
 Optional Fields are as follows:
 
-1. MSISDN - should u want to receive sms alerts
-2. Recieve daily reports, via email
+1. MSISDN - the users cellphone number in the MSISDN format (eg. 27825555555) should you want to receive sms alerts
+2. Receive daily reports, via email
 3. Receive weekly reports, via email
 4. Filter & List settings: here you may pre-define how you want to view your transactions
 
@@ -85,10 +84,6 @@ The statuses are as follows:
 
 2. List settings: Upon clicking on a transaction in the transactions page, you can choose by default whether to view the transaction on the same page, or to open it in a new window altogether.
 
-
- 
-
-
-
+If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-console/issues/new) with the 'documentation' label and we will strive to add it to this page.
 
 
