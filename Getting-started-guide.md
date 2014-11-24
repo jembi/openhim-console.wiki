@@ -59,7 +59,7 @@ Follow the below steps to successfully create/update a **Channel**
     * **Routes**:
         * **Mediator Route** - Select a mediator route if any, to populate the required route fields
         * **Name** - This is a descriptive name of the route
-        * **Route Type** - Select whether this route is an HTTP or TCP request
+        * **Route Type** - Select whether this route is an HTTP/TCP or MLLP request
         * **Path** - Supply a path the route should follow. If none supplied then the **Channel** URL Pattern will be used.
         * **Path Transform** - Applies a said-like expression to the path string - Multiple endpoints can be reached using the same route.
         * **Host** - The host where this route should go to.
@@ -79,5 +79,9 @@ Follow the below steps to successfully create/update a **Channel**
         * **Add Groups** - Add an entire group to receive alerts
             * **Add a new group** - Select a group from the drop down to be added to alerts
         * **+ Alert** - All required fields need to be supplied before the blue "**+ Save**" button becomes active.
+    * **Settings**:
+        * **Store Request Body** - Select whether or not to store the request body.
+        * **Store Response Body** - Select whether or not to store the response body.
+        * **NB!** - If a transaction is made through a POST/PUT/PATCH method and request body is NOT saved, then the transaction cannot be rerun.
 
 If you have any questions that are not covered in this guide, please [submit an issue](https://github.com/jembi/openhim-console/issues/new) with the 'documentation' label and we will strive to add it to this page.
