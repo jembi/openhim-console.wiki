@@ -14,21 +14,24 @@ For more details on the issues completed in this release see: https://github.com
 Planned releases
 ----------------
 
-### OpenHIM Console 1.1.x - ETA: TBD
+### OpenHIM Console 1.1.x - ETA: end of February 2015
 
 * Add visualiser UI
-* UI changes for restricted/not-stored request and response bodies
-* Add a UI for viewing ATNA audits
-* Improve documentation: tutorial and FAQ (5 votes)
+* UI changes for restricting storage of request and response bodies
+* Improved documentation: tutorial and FAQ  (see openhim.org)
+* UI changes for new user registration email
+* UI for allowing exporting of channel config
+* Add syntax highlighting to transactions page
+* Ensure the root password is reset of first login
+* Provide external config file
 * Bug fixes
 
 ### OpenHIM Console future releases
 
-* UI changes for new user registration email
-* Should we support async routes? (1 vote)
-* UI for allowing users to add custom pages with static content, perhaps to explain what their instance does (1 vote)
+* Should we support async routes?
+* UI for allowing users to add custom pages with static content, perhaps to explain what their instance does
 * UI for allowing routes to be load balanced
-* UI for allowing exporting of channel config
+* UI for viewing ATNA audit messages
 * Bug fixes
 
 Prior releases
