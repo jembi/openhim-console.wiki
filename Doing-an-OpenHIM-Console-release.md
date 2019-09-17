@@ -1,4 +1,4 @@
-1. [Dev machine] Bump the version code in these files
+1. [Dev machine] Bump the version code in these files, commit and push
     * package.json
     * package-lock.json
     * app/config/default.json
